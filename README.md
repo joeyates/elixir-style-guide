@@ -462,13 +462,13 @@ They are provided here for documentation purposes and for those maintaining olde
   ```elixir
   # Bad
   sum = 1+1
-  [first|rest] = 'three'
+  [first|rest] = [1,2,3]
   {a1,a2} = {2 ,3}
   Enum.join( [ "one" , << "two" >>, sum ])
 
   # Good
   sum = 1 + 2
-  [first | rest] = 'three'
+  [first | rest] = [1, 2, 3]
   {a1, a2} = {2, 3}
   Enum.join(["one", <<"two">>, sum])
   ```
