@@ -481,6 +481,7 @@ They are provided here for documentation purposes and for those maintaining olde
   # Bad
   angle = - 45
   ^ result = Float.parse("42.01")
+  2 in 1 .. 5
 
   # Good
   angle = -45
