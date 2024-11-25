@@ -680,17 +680,6 @@ They are provided here for documentation purposes and for those maintaining olde
 
   The same non-alignment rule applies to `<-` and `->` clauses as well.
 
-* <a name="pipeline-indentation"></a>
-  Use a single level of indentation for multi-line pipelines.
-  <sup>[[link](#pipeline-indentation)]</sup>
-
-  ```elixir
-  input
-  |> String.strip()
-  |> String.downcase()
-  |> String.slice(1, 3)
-  ```
-
 ### Term representation
 
 * <a name="underscores-in-numerics"></a>
