@@ -15,7 +15,7 @@
   * [Exceptions](#exceptions)
   * [ExUnit](#exunit)
 
-The following section are automatically applied by the code formatter in Elixir v1.6 and listed here only for documentation purposes:
+The following sections are automatically applied by the code formatter in Elixir v1.6 and listed here only for documentation purposes:
 
 * [Formatting](#formatting)
   * [Whitespace](#whitespace)
